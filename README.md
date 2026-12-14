@@ -1,5 +1,7 @@
 # JavaScript Exercises
 
+[![JavaScript tests](https://github.com/RapssSukyy/ujian-java-script/actions/workflows/javascript-tests.yml/badge.svg)](https://github.com/RapssSukyy/ujian-java-script/actions/workflows/javascript-tests.yml)
+
 A small coursework repository containing two browser-based JavaScript exercises. These files demonstrate form input, numeric operations, date arithmetic, and DOM updates.
 
 ## Exercises
@@ -29,6 +31,19 @@ kalkulator.html
 kalkulator.js
 tanggal.html
 tanggal.js
+tests/exercises.test.mjs
 ```
+
+## Automated tests
+
+With Node.js 22 or later, run:
+
+```bash
+node --check kalkulator.js
+node --check tanggal.js
+node --test tests/exercises.test.mjs
+```
+
+GitHub Actions runs the same syntax checks and five DOM-stub tests on pushes to `main` and pull requests. The tests cover multiplication, division, division by zero, reversed dates, leap days, and identical dates. They exercise the scripts in Node.js using simulated DOM elements, not a real-browser end-to-end test.
 
 These are learning exercises with limited input validation, not a production calculator or date utility.
