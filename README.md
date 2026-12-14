@@ -4,6 +4,12 @@
 
 A small coursework repository containing two browser-based JavaScript exercises. These files demonstrate form input, numeric operations, date arithmetic, and DOM updates.
 
+## Live demos
+
+[Calculator](https://rapsssukyy.github.io/RapssSukyy/demo/calculator.html) · [Date difference](https://rapsssukyy.github.io/RapssSukyy/demo/date-difference.html)
+
+The hosted portfolio versions adapt the original coursework with a responsive interface and additional input validation. The original exercise files in this repository are unchanged.
+
 ## Exercises
 
 | Exercise | What it does |
